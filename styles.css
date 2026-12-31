@@ -29,3 +29,15 @@
 @media (max-width: 760px) {
   .site-preview-frame { width: 84%; height: 172px; }
 }
+.wip-spark[href]:hover{color:var(--green);transform:translate(2px,-2px)}
+
+
+/* Hara General Services live project visual */
+.visual-hara{background:#e2e8df}
+.hara-preview{position:absolute;left:50%;top:62px;transform:translateX(-50%);width:min(76%,390px);height:184px;display:flex;align-items:center;gap:15px;padding:20px;background:#f8f8f2;border:1px solid rgba(60,78,57,.13);border-radius:6px;box-shadow:0 14px 42px rgba(48,64,47,.09)}
+.hara-monogram{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;border-radius:50%;background:#293b2d;color:#f5f4ef;font:500 21px var(--serif)}
+.hara-preview-copy{display:flex;flex-direction:column;gap:9px}
+.hara-preview-copy b{font:600 17px/1.25 var(--display);letter-spacing:-.045em;color:#29352b}
+.hara-preview-copy i{font:8px var(--mono);font-style:normal;color:#788174}
+.hara-preview-line{position:absolute;left:20px;right:20px;bottom:17px;height:1px;background:#e4e7df}
+@media(max-width:390px){.hara-preview{top:53px;height:158px}.hara-preview-copy b{font-size:15px}}
